@@ -1,5 +1,7 @@
 # Mandarin notes
 
+Play it at https://ishowadanzy.github.io/mandarin-notes/
+
 A beginner Mandarin page for Units 1 to 4. Walk a red lantern street, play a picture story behind each gate, tap any word to hear it, then try the drills and a mock test.
 
 Open `index.html` through any web server. There is nothing to build.
